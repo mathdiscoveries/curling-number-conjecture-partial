@@ -1,0 +1,442 @@
+{
+  "checks": [
+    {
+      "detail": "first >3 at len=41, k=4, max before=3",
+      "name": "promoted2_overshoot_at_41",
+      "ok": true
+    },
+    {
+      "detail": "first >4 at len=342, k=5, max before=4",
+      "name": "promoted3_overshoot_at_342",
+      "ok": true
+    },
+    {
+      "detail": "floor((p3_len - 1) / 4) = 85",
+      "name": "fourth_power_root_bound_85",
+      "ok": true
+    },
+    {
+      "detail": "promotedWord(2, 41) = b2 ++ [3]",
+      "name": "promoted2_block_identity",
+      "ok": true
+    },
+    {
+      "detail": "promotedWord(3, 342) = c3 ++ [4]",
+      "name": "promoted3_block_identity",
+      "ok": true
+    },
+    {
+      "detail": "All 6 intermediate reversed suffixes pass the backward cube transfer test",
+      "name": "all_chain_words_transfer",
+      "ok": true
+    },
+    {
+      "detail": "First non-trivial record cube at stage=44, p=4, k=3",
+      "name": "gij_stage44_ends_in_cube4",
+      "ok": true
+    },
+    {
+      "detail": "k(S([1], 40)) = 2",
+      "name": "gij_stage40_k_is_2",
+      "ok": true
+    },
+    {
+      "detail": "Every cube before stage 44 in S([1]) has period <= 1",
+      "name": "gij_earlier_cubes_period_le_1",
+      "ok": true
+    },
+    {
+      "detail": "Bare cube [2,2,2,3]^3 reaches 1 in 2 steps and S([1], 46) reaches 1",
+      "name": "gij_bare_cube_reaches_1_in_2",
+      "ok": true
+    },
+    {
+      "detail": "k(S([1], 45)) = 2 == k(last 8 entries) = 2",
+      "name": "gij_stage45_window_agrees",
+      "ok": true
+    },
+    {
+      "detail": "All 42 outputs of [2,2,3,2,2,2,3,2] lie in {2, 3}",
+      "name": "bin_seed_42_in_23",
+      "ok": true
+    },
+    {
+      "detail": "First departure at i=2, k=3",
+      "name": "bin_seed_departure_valid",
+      "ok": true
+    },
+    {
+      "detail": "i=2 < 3*p=3",
+      "name": "bin_seed_crossing_cube_bound",
+      "ok": true
+    },
+    {
+      "detail": "Total {2,3} seeds of length 1..14 = 32766",
+      "name": "census_total_32766",
+      "ok": true
+    },
+    {
+      "detail": "At L=14: yiyu=3272 < av32223=11690 < av232223=14183 < total=16384",
+      "name": "census_strict_inclusion",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "census_max_len",
+      "note": "input_param:max_seed_length_for_family_size_census",
+      "raw": "14"
+    },
+    {
+      "key": "tail_census_max_len",
+      "note": "input_param:max_seed_length_for_exhaustive_tail_census",
+      "raw": "12"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "b1_len": {
+      "auxiliary": false,
+      "key": "b1_len",
+      "note": "Length of order-2 level-1 block b1 = b0^3 3",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "b2_len": {
+      "auxiliary": false,
+      "key": "b2_len",
+      "note": "Length of order-2 level-2 block b2 = b1^3 3",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "bin_witness_cube_p": {
+      "auxiliary": false,
+      "key": "bin_witness_cube_p",
+      "note": "Minimal cube period at departure offset for [2,2,3,2,2,2,3,2]",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "bin_witness_dep_i": {
+      "auxiliary": false,
+      "key": "bin_witness_dep_i",
+      "note": "First departure offset i < 41 for [2,2,3,2,2,2,3,2]",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "bin_witness_len": {
+      "auxiliary": false,
+      "key": "bin_witness_len",
+      "note": "Length of binary-run witness seed [2,2,3,2,2,2,3,2]",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "c1_len": {
+      "auxiliary": false,
+      "key": "c1_len",
+      "note": "Length of order-3 level-1 block c1 = c0^4 4",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "c2_len": {
+      "auxiliary": false,
+      "key": "c2_len",
+      "note": "Length of order-3 level-2 block c2 = c1^4 4",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "c3_len": {
+      "auxiliary": false,
+      "key": "c3_len",
+      "note": "Length of order-3 level-3 block c3 = c2^4 4",
+      "ratio": null,
+      "raw": "341",
+      "tex": "341",
+      "word": "three hundred forty-one"
+    },
+    "census_cov_2223": {
+      "auxiliary": false,
+      "key": "census_cov_2223",
+      "note": "{2,3} seeds of lengths 1..14 omitting 2,2,2,3",
+      "ratio": null,
+      "raw": "15051",
+      "tex": "15{,}051",
+      "word": "fifteen thousand fifty-one"
+    },
+    "census_cov_232223": {
+      "auxiliary": false,
+      "key": "census_cov_232223",
+      "note": "{2,3} seeds of lengths 1..14 omitting 2,3,2,2,2,3",
+      "ratio": null,
+      "raw": "28828",
+      "tex": "28{,}828",
+      "word": "twenty-eight thousand eight hundred twenty-eight"
+    },
+    "census_cov_32223": {
+      "auxiliary": false,
+      "key": "census_cov_32223",
+      "note": "{2,3} seeds of lengths 1..14 omitting 3,2,2,2,3",
+      "ratio": null,
+      "raw": "24214",
+      "tex": "24{,}214",
+      "word": "twenty-four thousand two hundred fourteen"
+    },
+    "census_cov_yiyu": {
+      "auxiliary": false,
+      "key": "census_cov_yiyu",
+      "note": "{2,3} seeds of lengths 1..14 with at most one 22",
+      "ratio": null,
+      "raw": "7,850",
+      "tex": "7,850",
+      "word": null
+    },
+    "census_max_len": {
+      "auxiliary": false,
+      "key": "census_max_len",
+      "note": "input_param:max_seed_length_for_family_size_census",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "census_total_seeds": {
+      "auxiliary": false,
+      "key": "census_total_seeds",
+      "note": "Total {2,3} seeds of lengths 1..14",
+      "ratio": null,
+      "raw": "32766",
+      "tex": "32{,}766",
+      "word": "thirty-two thousand seven hundred sixty-six"
+    },
+    "fourth_power_bound": {
+      "auxiliary": false,
+      "key": "fourth_power_bound",
+      "note": "Upper bound floor(341/4) = 85 on terminal fourth-power root length (attained in promotedWord(3, 340))",
+      "ratio": null,
+      "raw": "85",
+      "tex": "85",
+      "word": "eighty-five"
+    },
+    "gij_bare_steps": {
+      "auxiliary": false,
+      "key": "gij_bare_steps",
+      "note": "Steps for bare cube (2,2,2,3)^3 to reach curling number 1",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "gij_hit_stage": {
+      "auxiliary": false,
+      "key": "gij_hit_stage",
+      "note": "Stage where seed [1] hits curling number 1 after stage 44",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "gij_horizon_lhs": {
+      "auxiliary": false,
+      "key": "gij_horizon_lhs",
+      "note": "t + 6B for Gijswijt stage-44 witness (B=1, t=2)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "gij_horizon_rhs": {
+      "auxiliary": false,
+      "key": "gij_horizon_rhs",
+      "note": "3p + 2 horizon bound for Gijswijt stage-44 witness (p=4)",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "gij_record_period": {
+      "auxiliary": false,
+      "key": "gij_record_period",
+      "note": "Minimal cube period at stage 44 of seed [1]",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "gij_record_stage": {
+      "auxiliary": false,
+      "key": "gij_record_stage",
+      "note": "First non-trivial record-cube stage of seed [1]",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "gij_two_p": {
+      "auxiliary": false,
+      "key": "gij_two_p",
+      "note": "2p suffix window length for Gijswijt stage-45 witness (p=4)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "l14_cov_232223": {
+      "auxiliary": false,
+      "key": "l14_cov_232223",
+      "note": "Length-14 {2,3} seeds omitting 2,3,2,2,2,3",
+      "ratio": null,
+      "raw": "14,183",
+      "tex": "14,183",
+      "word": null
+    },
+    "l14_cov_32223": {
+      "auxiliary": false,
+      "key": "l14_cov_32223",
+      "note": "Length-14 {2,3} seeds omitting 3,2,2,2,3",
+      "ratio": null,
+      "raw": "11,690",
+      "tex": "11,690",
+      "word": null
+    },
+    "l14_cov_yiyu": {
+      "auxiliary": false,
+      "key": "l14_cov_yiyu",
+      "note": "Length-14 {2,3} seeds with at most one 22",
+      "ratio": null,
+      "raw": "3,272",
+      "tex": "3,272",
+      "word": null
+    },
+    "l14_pct_232223": {
+      "auxiliary": false,
+      "key": "l14_pct_232223",
+      "note": "Percentage of length-14 {2,3} seeds omitting 2,3,2,2,2,3",
+      "ratio": null,
+      "raw": "86.6",
+      "tex": "86.6",
+      "word": null
+    },
+    "l14_pct_32223": {
+      "auxiliary": false,
+      "key": "l14_pct_32223",
+      "note": "Percentage of length-14 {2,3} seeds omitting 3,2,2,2,3",
+      "ratio": null,
+      "raw": "71.4",
+      "tex": "71.4",
+      "word": null
+    },
+    "l14_pct_yiyu": {
+      "auxiliary": false,
+      "key": "l14_pct_yiyu",
+      "note": "Percentage of length-14 {2,3} seeds with at most one 22",
+      "ratio": null,
+      "raw": "20.0",
+      "tex": "20.0",
+      "word": null
+    },
+    "l14_total": {
+      "auxiliary": false,
+      "key": "l14_total",
+      "note": "Total {2,3} seeds of length 14 (2^14)",
+      "ratio": null,
+      "raw": "16,384",
+      "tex": "16,384",
+      "word": null
+    },
+    "p2_overshoot_k": {
+      "auxiliary": false,
+      "key": "p2_overshoot_k",
+      "note": "Curling number k(promotedWord(2, 41))",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "p2_overshoot_len": {
+      "auxiliary": false,
+      "key": "p2_overshoot_len",
+      "note": "First length where promotedWord(2, t) has curling number > 3",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "p2_run_len": {
+      "auxiliary": false,
+      "key": "p2_run_len",
+      "note": "Run length 42 = 41 + 1 in binary_run_has_crossing_cube",
+      "ratio": null,
+      "raw": "42",
+      "tex": "42",
+      "word": "forty-two"
+    },
+    "p3_overshoot_k": {
+      "auxiliary": false,
+      "key": "p3_overshoot_k",
+      "note": "Curling number k(promotedWord(3, 342))",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "p3_overshoot_len": {
+      "auxiliary": false,
+      "key": "p3_overshoot_len",
+      "note": "First length where promotedWord(3, t) has curling number > 4",
+      "ratio": null,
+      "raw": "342",
+      "tex": "342",
+      "word": "three hundred forty-two"
+    },
+    "tail_census_max_len": {
+      "auxiliary": false,
+      "key": "tail_census_max_len",
+      "note": "input_param:max_seed_length_for_exhaustive_tail_census",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "tail_max_32223_12": {
+      "auxiliary": false,
+      "key": "tail_max_32223_12",
+      "note": "Max steps to 1 over {2,3} seeds of length <= 12 omitting 3,2,2,2,3",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "tail_max_all_12": {
+      "auxiliary": false,
+      "key": "tail_max_all_12",
+      "note": "Max steps to 1 over all {2,3} seeds of length <= 12",
+      "ratio": null,
+      "raw": "112",
+      "tex": "112",
+      "word": "one hundred twelve"
+    },
+    "transfer_steps_verified": {
+      "auxiliary": false,
+      "key": "transfer_steps_verified",
+      "note": "Number of backward-transfer overlap checks along the recurrence chain",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    }
+  }
+}
