@@ -77,6 +77,9 @@ Read status matches `formalization.yaml`:
 - **google-deepmind/formal-conjectures**, `FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean`. Lean 4 statement of the conjecture; the definitions `k` and `S` here are copied verbatim from it.
 
 Every seed satisfying any of Yi Yu's three Zenodo notes (`24703427`, `24711952`, `24711964`) contains no `2,2,2` and hence no `2,3,2,2,2,3`, so its reach-1 statement is contained in `reaches_one_of_missing_232223_int` (T3, and in its corollary T5). This package recovers **none** of the three Zenodo notes' step bounds.
+- **J. Kok, N. Sudev, and C. Sudev**, *"On the Curling Number of Certain Graphs"*, `arXiv:1506.00813` (v2, 4 Jun 2015). Background, not formalized in Lean. Abstract, Section 1 and Section 2 up to Theorem 2.7 read from the arXiv v2 text extraction. Theorem 2.7 states the conjecture for suitably rearranged degree sequences of connected graphs; when equal degrees stand together, such a seed omits `2,3,2,2,2,3` and T3 applies.
+- **L. van de Pol**, *"The Growth Rate of Gijswijt's Sequence"*, J. Integer Sequences 28 (2025), Article 25.4.6, `arXiv:2209.04657` (v3, 19 Aug 2025). Background, not formalized in Lean. Abstract and Section 1 read from the arXiv v3 text extraction. Theorem 1 determines the growth of the position at which `n ≥ 4` first occurs in Gijswijt's sequence.
+- **G. Caveney, H. Dong, and J. Shallit**, *"Repetition Avoidance in Curling-Number Transforms"*, `arXiv:2608.15670` (v1, 16 Aug 2026). Background, not formalized in Lean. Sections 1–5 read from the arXiv v1 text extraction. Studies words that avoid repetitions together with the sequence of curling numbers of their prefixes.
 
 ## Provenance and Review Status
 

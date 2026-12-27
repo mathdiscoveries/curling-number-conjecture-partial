@@ -113,6 +113,37 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Concept DOI doi:10.5281/zenodo.24711963; read in full from TeX source. Written proof produced with AI assistance, not formalized in Lean. Gives uniform step bound min{floor(N/2) + 18, 78} appends for nonempty integer seeds of length N with no 222 satisfying its arithmetic-progression condition on 22-end positions and positions of values b >= 4. Every such seed avoids 2,2,2 and hence 2,3,2,2,2,3, so its reach-1 statement is contained in T3 (and T5); this package recovers none of the step bounds of doi:10.5281/zenodo.24703427, doi:10.5281/zenodo.24711952, or doi:10.5281/zenodo.24711964."
+  - title: "On the Curling Number of Certain Graphs"
+    authors:
+      - "J. Kok"
+      - "N. Sudev"
+      - "C. Sudev"
+    id: "arXiv:1506.00813"
+    type: paper
+    location: "arXiv:1506.00813 (v2, 2015)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background, not formalized in Lean. Abstract, Section 1 and Section 2 up to Theorem 2.7 read (arXiv v2 text extraction). Theorem 2.7 states the conjecture for suitably rearranged degree sequences of connected graphs; when equal degrees stand together, such a seed omits 2,3,2,2,2,3 and T3 applies."
+  - title: "The Growth Rate of Gijswijt's Sequence"
+    authors:
+      - "L. van de Pol"
+    id: "arXiv:2209.04657"
+    type: paper
+    location: "J. Integer Sequences 28 (2025), Article 25.4.6; arXiv:2209.04657"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background, not formalized in Lean. Abstract and Section 1 read (arXiv v3 text extraction). Theorem 1 determines the growth of the position at which n >= 4 first occurs in Gijswijt's sequence."
+  - title: "Repetition Avoidance in Curling-Number Transforms"
+    authors:
+      - "G. Caveney"
+      - "H. Dong"
+      - "J. Shallit"
+    id: "arXiv:2608.15670"
+    type: paper
+    location: "arXiv:2608.15670 (v1, 2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background, not formalized in Lean. Sections 1-5 read (arXiv v1 text extraction). Studies words that avoid repetitions together with the sequence of curling numbers of their prefixes."
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/0912.2382/CurlingNumberConjecture.lean"
