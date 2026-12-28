@@ -28,7 +28,7 @@ The source formalization proved six further results that were left out of the co
 ### 2. `curling_number_conjecture_of_eventually_bounded_witness`, `curling_number_conjecture_of_eventually_le_two`, `bounded_higher_witness_iff_low_gaps`, `unconditional_global_record_jump_dichotomy` (no certified non-vacuity)
 
 - **Statements:** each is a criterion about an orbit's eventual behaviour (attaining blocks of bounded length from some stage on; curling numbers eventually at most `2`; an equivalence for orbits with curling numbers bounded by `M`; a record-jump dichotomy for orbits with all curling numbers in `[2, M]`).
-- **Barrier:** each hypothesis constrains the whole infinite orbit without a finite pre-1 guard. No finite computation can exhibit an orbit that satisfies it, and the hypothesis is not equivalent to `¬ CurlingNumberConjecture`, so neither a concrete witness nor a `↔ ¬ CurlingNumberConjecture` receipt is available. Rather than state them with no certificate that their hypotheses can hold, they were left out of this package.
+- **Barrier:** each hypothesis constrains the whole infinite orbit without a finite pre-1 guard. No finite computation can exhibit an orbit that satisfies it, and this package proves no equivalence of the hypothesis with `¬ CurlingNumberConjecture`, so neither a concrete witness nor a `↔ ¬ CurlingNumberConjecture` receipt is available. This does not say that no equivalence holds: for the record-jump dichotomy one does, since the outputs of an orbit that never reaches `1` are at least `2` and occur in the seed. Rather than state them with no certificate that their hypotheses can hold, they were left out of this package.
 
 ### 3. `marked_cube_replay_forces_hit` (statement not auditable in plain language)
 
