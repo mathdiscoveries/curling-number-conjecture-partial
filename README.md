@@ -1,4 +1,4 @@
-# Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds
+# Curling Number Conjecture: Partial Results (5 Independent, 14 Compared Lean Theorems)
 
 Lean 4 + Mathlib formalization of partial results on the Curling Number Conjecture. The conjecture itself remains open, and this package does not prove it.
 

@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
+  name: "Curling Number Conjecture: Partial Results (5 Independent, 14 Compared Lean Theorems)"
   description: >-
     The Curling Number Conjecture (Chaffin and Sloane, arXiv:0912.2382) asserts
     every nonempty integer seed's curling sequence eventually appends 1; it
@@ -33,7 +33,7 @@ classification:
   msc2020: ["11B83", "05A05", "11B85"]
 
 sources:
-  - title: "Curling Number Conjecture: Partial Results on Seed Families, Recurrent Words and Power Bounds"
+  - title: "Curling Number Conjecture: Partial Results (5 Independent, 14 Compared Lean Theorems)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25109016"
